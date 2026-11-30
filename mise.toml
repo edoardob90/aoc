@@ -2,8 +2,7 @@
 _.python.venv = { path = ".venv", create = true }
 PYTHONPATH = "{{config_root}}"
 
-[tools]
-python = ["3.14", "pypy3.11-7.3.20"]
+# Python comes from uv via .python-version; for PyPy: uv run --python pypy@3.11 ...
 
 [tasks.setup]
 description = "Install/update copier dependencies in project venv"
