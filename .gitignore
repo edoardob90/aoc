@@ -16,3 +16,7 @@ __pycache__/
 *.pyc
 .claude/settings.local.json
 CLAUDE.md
+
+# Misc
+.envrc
+log.md
